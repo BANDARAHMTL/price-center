@@ -59,20 +59,15 @@ body {
 .brand {
   display: flex;
   align-items: center;
-  gap: 12px;
-  min-width: 240px;
+  min-width: 96px;
 }
 
 .brand-logo {
-  width: 72px;
-  height: 72px;
+  width: 96px;
+  height: 96px;
   flex: none;
   object-fit: contain;
   border-radius: 8px;
-}
-
-.brand-copy {
-  min-width: 0;
 }
 
 h1 {

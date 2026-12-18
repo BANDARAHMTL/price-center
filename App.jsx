@@ -867,12 +867,6 @@ function App() {
             src={blueBizLogo}
             alt="Blue Biz Lanka"
           />
-          <div className="brand-copy">
-            <h1>🐟 Daily Fish Prices</h1>
-            <div className="sub">
-              Sri Lanka wholesale & retail fish rates (Rs. per kg)
-            </div>
-          </div>
         </div>
         <div className="top-actions">
           <div className="date-box" aria-label="Selected date">
