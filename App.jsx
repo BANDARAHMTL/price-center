@@ -1,6 +1,7 @@
 import React, { useState, useEffect, useMemo } from "react";
 import "./App.css";
 import GoogleChart from "./GoogleChart.jsx";
+import blueBizLogo from "./assets/blue-biz-lanka-logo.jpg";
 import balayaImg from "./assets/balaya.png";
 import kelawallaImg from "./assets/kelawalla.jpg";
 import thalapathImg from "./assets/thalapath.jpg";
@@ -861,9 +862,16 @@ function App() {
     <div className="wrap">
       <header className="top">
         <div className="brand">
-          <h1>🐟 Daily Fish Prices</h1>
-          <div className="sub">
-            Sri Lanka wholesale & retail fish rates (Rs. per kg)
+          <img
+            className="brand-logo"
+            src={blueBizLogo}
+            alt="Blue Biz Lanka"
+          />
+          <div className="brand-copy">
+            <h1>🐟 Daily Fish Prices</h1>
+            <div className="sub">
+              Sri Lanka wholesale & retail fish rates (Rs. per kg)
+            </div>
           </div>
         </div>
         <div className="top-actions">

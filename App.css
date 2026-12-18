@@ -57,7 +57,22 @@ body {
 }
 
 .brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
   min-width: 240px;
+}
+
+.brand-logo {
+  width: 72px;
+  height: 72px;
+  flex: none;
+  object-fit: contain;
+  border-radius: 8px;
+}
+
+.brand-copy {
+  min-width: 0;
 }
 
 h1 {
