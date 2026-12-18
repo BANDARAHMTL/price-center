@@ -867,6 +867,7 @@ function App() {
             src={blueBizLogo}
             alt="Blue Biz Lanka"
           />
+          <h1>Daily Fish Prices</h1>
         </div>
         <div className="top-actions">
           <div className="date-box" aria-label="Selected date">
